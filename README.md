@@ -139,9 +139,11 @@ Open `http://localhost:5173` in your browser.
 
 ---
 
-### 4. Compiling & Installing the Android Mobile APK 📱
+### 4. Downloading, Compiling & Installing the Android Mobile APK 📱
 
-The project includes a ready-to-build Android native wrapper via Capacitor:
+> 📦 **Pre-built APK Download**: Grab the latest ready-to-install `fittrack-3d-mobile.apk` directly from **[GitHub Releases](https://github.com/jeyfreck/FitTrack/releases/latest)**.
+
+The project also includes a ready-to-build Android native wrapper via Capacitor if you want to compile from source:
 
 ```bash
 cd frontend
@@ -201,8 +203,8 @@ mvn test
 
 ## 👤 Author & Repository
 
-- **Repository**: [https://github.com/jeyfreck/fittrackProyect](https://github.com/jeyfreck/fittrackProyect)
-- **Author**: **Keyron Fernández Freckleton** ([@jeyfreck](https://github.com/jeyfreck))
+- **Repository**: [https://github.com/jeyfreck/FitTrack](https://github.com/jeyfreck/FitTrack)
+- **Author**: **Alexander Freckleton** ([@jeyfreck](https://github.com/jeyfreck))
 
 ---
 
